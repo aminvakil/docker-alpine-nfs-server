@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 ENV container docker
 LABEL maintainer="Amin Vakil <info@aminvakil.com>"
 
